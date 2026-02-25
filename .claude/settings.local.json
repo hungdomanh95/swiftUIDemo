@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(__NEW_LINE_1faeab04451725cb__ mv /Users/kinodev/MAFC/PROJECT/SwiftUIDemo/SwiftUIDemo/Binding.swift /Users/kinodev/MAFC/PROJECT/SwiftUIDemo/SwiftUIDemo/Topics/02_Binding/BindingView.swift)",
+      "Bash(__NEW_LINE_1faeab04451725cb__ echo \"Moved topic files\")",
+      "Bash(__NEW_LINE_48e2ed3254444eb2__ mv /Users/kinodev/MAFC/PROJECT/SwiftUIDemo/SwiftUIDemo/ContentView.swift /Users/kinodev/MAFC/PROJECT/SwiftUIDemo/SwiftUIDemo/App/ContentView.swift)",
+      "Bash(__NEW_LINE_48e2ed3254444eb2__ echo \"Moved App files\")"
+    ]
+  }
+}
